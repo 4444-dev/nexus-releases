@@ -2,11 +2,11 @@
     "fortnite":  {
                      "version":  "1.0.0",
                      "url":  "https://github.com/4444-dev/nexus-releases/releases/latest/download/NexusFN.exe",
-                     "sha256":  "b0808719c817b4abf2b3ae7a4df4e26e8bfa65e6b6709d53e37c2a2bbc8ceec7"
+                     "sha256":  "8bb8e44ad4a5d0850b5b3b1436f94d0d35abec15db259b22e182b1703c49bc97"
                  },
     "robrun":  {
                    "version":  "1.0.0",
                    "url":  "https://github.com/4444-dev/nexus-releases/releases/latest/download/Nexus.exe",
-                   "sha256":  "ebeb2f2bd6efe7e11d35ac9b94e82e27ecf2a81393766b033b1f6c7a09398b7d"
+                   "sha256":  "da2d9cb03a8e5f41f4978657785c05ec544bdd87ab446e65d9d63cf8cd845f01"
                }
 }
